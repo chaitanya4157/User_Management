@@ -30,30 +30,56 @@ A company-style User Management System built with **Spring Boot**. It manages em
 
 # Project Structure
 
+
 user-management/
+│
 ├── pom.xml
-├── mvnw / mvnw.cmd
+├── mvnw
+├── mvnw.cmd
 ├── .env.example
 ├── .gitignore
 ├── README.md
-└── src
-    ├── main
-    │   ├── java/com/chaitanya/usermanagement
-    │   │   ├── UserManagementApplication.java
-    │   │   ├── controller   → UserController
-    │   │   ├── service      → UserService, UserServiceImpl
-    │   │   ├── repository   → UserRepository
-    │   │   ├── entity       → User, Role, Status
-    │   │   ├── dto          → UserRequestDTO, UserResponseDTO, UserMapper
-    │   │   └── exception    → UserNotFoundException, DuplicateEmailException,
-    │   │                      ErrorResponse, GlobalExceptionHandler
-    │   └── resources
+│
+└── src/
+    ├── main/
+    │   ├── java/
+    │   │   └── com/chaitanya/usermanagement/
+    │   │       ├── UserManagementApplication.java
+    │   │       ├── controller/
+    │   │       │   └── UserController.java
+    │   │       ├── service/
+    │   │       │   ├── UserService.java
+    │   │       │   └── UserServiceImpl.java
+    │   │       ├── repository/
+    │   │       │   └── UserRepository.java
+    │   │       ├── entity/
+    │   │       │   ├── User.java
+    │   │       │   ├── Role.java
+    │   │       │   └── Status.java
+    │   │       ├── dto/
+    │   │       │   ├── UserRequestDTO.java
+    │   │       │   ├── UserResponseDTO.java
+    │   │       │   └── UserMapper.java
+    │   │       └── exception/
+    │   │           ├── UserNotFoundException.java
+    │   │           ├── DuplicateEmailException.java
+    │   │           ├── ErrorResponse.java
+    │   │           └── GlobalExceptionHandler.java
+    │   │
+    │   └── resources/
     │       ├── application.properties
-    │       └── static       → index.html, style.css, app.js (frontend)
-    └── test
-        └── java/com/chaitanya/usermanagement
-            ├── service      → UserServiceImplTest
-            └── controller   → UserControllerTest
+    │       └── static/
+    │           ├── index.html
+    │           ├── style.css
+    │           └── app.js
+    │
+    └── test/
+        └── java/
+            └── com/chaitanya/usermanagement/
+                ├── service/
+                │   └── UserServiceImplTest.java
+                └── controller/
+                    └── UserControllerTest.java
 
 
 # Setup & Run

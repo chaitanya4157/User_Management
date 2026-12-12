@@ -31,55 +31,39 @@ A company-style User Management System built with **Spring Boot**. It manages em
 # Project Structure
 
 
+
+## Project Structure
+
+```text
 user-management/
-│
 ├── pom.xml
 ├── mvnw
 ├── mvnw.cmd
 ├── .env.example
 ├── .gitignore
 ├── README.md
-│
 └── src/
     ├── main/
-    │   ├── java/
-    │   │   └── com/chaitanya/usermanagement/
-    │   │       ├── UserManagementApplication.java
-    │   │       ├── controller/
-    │   │       │   └── UserController.java
-    │   │       ├── service/
-    │   │       │   ├── UserService.java
-    │   │       │   └── UserServiceImpl.java
-    │   │       ├── repository/
-    │   │       │   └── UserRepository.java
-    │   │       ├── entity/
-    │   │       │   ├── User.java
-    │   │       │   ├── Role.java
-    │   │       │   └── Status.java
-    │   │       ├── dto/
-    │   │       │   ├── UserRequestDTO.java
-    │   │       │   ├── UserResponseDTO.java
-    │   │       │   └── UserMapper.java
-    │   │       └── exception/
-    │   │           ├── UserNotFoundException.java
-    │   │           ├── DuplicateEmailException.java
-    │   │           ├── ErrorResponse.java
-    │   │           └── GlobalExceptionHandler.java
-    │   │
+    │   ├── java/com/chaitanya/usermanagement/
+    │   │   ├── UserManagementApplication.java
+    │   │   ├── controller/
+    │   │   ├── service/
+    │   │   ├── repository/
+    │   │   ├── entity/
+    │   │   ├── dto/
+    │   │   └── exception/
     │   └── resources/
     │       ├── application.properties
     │       └── static/
     │           ├── index.html
     │           ├── style.css
     │           └── app.js
-    │
     └── test/
-        └── java/
-            └── com/chaitanya/usermanagement/
-                ├── service/
-                │   └── UserServiceImplTest.java
-                └── controller/
-                    └── UserControllerTest.java
+        └── java/com/chaitanya/usermanagement/
+            ├── service/
+            └── controller/
+```
+
 
 
 # Setup & Run

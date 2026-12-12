@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>User Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>User Management System</h1>
+        <p>Spring Boot REST API + MySQL &nbsp;|&nbsp; Built by Deshaboina Chaitanya</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2 id="formTitle">Add User</h2>
+            <form id="userForm" novalidate>
+                <input type="hidden" id="userId">
+
+                <div class="grid">
+                    <div>
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="e.g. Chaitanya Deshaboina">
+                        <small class="error" id="err-name"></small>
+                    </div>
+                    <div>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="e.g. name@company.com">
+                        <small class="error" id="err-email"></small>
+                    </div>
+                    <div>
+                        <label for="phone">Phone</label>
+                        <input type="text" id="phone" maxlength="10" placeholder="10-digit mobile number">
+                        <small class="error" id="err-phone"></small>
+                    </div>
+                    <div>
+                        <label for="department">Department</label>
+                        <input type="text" id="department" list="departments" placeholder="e.g. Engineering">
+                        <datalist id="departments">
+                            <option value="Engineering">
+                            <option value="Human Resources">
+                            <option value="Finance">
+                            <option value="Sales">
+                            <option value="Marketing">
+                            <option value="Operations">
+                            <option value="IT Support">
+                        </datalist>
+                        <small class="error" id="err-department"></small>
+                    </div>
+                    <div>
+                        <label for="role">Role</label>
+                        <select id="role">
+                            <option value="EMPLOYEE">Employee</option>
+                            <option value="MANAGER">Manager</option>
+                            <option value="ADMIN">Admin</option>
+                        </select>
+                        <small class="error" id="err-role"></small>
+                    </div>
+                    <div>
+                        <label for="status">Status</label>
+                        <select id="status">
+                            <option value="ACTIVE">Active</option>
+                            <option value="INACTIVE">Inactive</option>
+                        </select>
+                        <small class="error" id="err-status"></small>
+                    </div>
+                </div>
+
+                <div class="buttons">
+                    <button type="submit" id="submitBtn">Add User</button>
+                    <button type="button" id="cancelBtn" class="secondary hidden">Cancel</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="card">
+            <div class="list-header">
+                <h2>All Users <span id="count"></span></h2>
+                <div class="filters">
+                    <input type="search" id="search" placeholder="Search name, email, department...">
+                    <select id="filterRole">
+                        <option value="">All roles</option>
+                        <option value="ADMIN">Admin</option>
+                        <option value="MANAGER">Manager</option>
+                        <option value="EMPLOYEE">Employee</option>
+                    </select>
+                    <select id="filterStatus">
+                        <option value="">All status</option>
+                        <option value="ACTIVE">Active</option>
+                        <option value="INACTIVE">Inactive</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th><th>Name</th><th>Email</th><th>Phone</th>
+                            <th>Department</th><th>Role</th><th>Status</th><th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="userTable"></tbody>
+                </table>
+            </div>
+            <p id="emptyMsg" class="empty hidden">No users found.</p>
+        </section>
+    </main>
+
+    <div id="toast" class="toast hidden"></div>
+    <script src="app.js"></script>
+</body>
+</html>

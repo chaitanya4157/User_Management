@@ -30,35 +30,37 @@ A company-style User Management System built with Spring Boot. It manages employ
 
 ## Project Structure
 
+## Project Structure
+
+```text
 user-management/
-├── pom.xml
-├── mvnw
-├── mvnw.cmd
-├── .env.example
+├── pom.xml                             # Maven build file & dependencies
+├── mvnw                                # Maven Wrapper (Mac/Linux)
+├── mvnw.cmd                            # Maven Wrapper (Windows)
+├── .env.example                        # Sample environment variables
 ├── .gitignore
 ├── README.md
 └── src/
     ├── main/
     │   ├── java/com/chaitanya/usermanagement/
-    │   │   ├── UserManagementApplication.java
-    │   │   ├── controller/
-    │   │   ├── service/
-    │   │   ├── repository/
-    │   │   ├── entity/
-    │   │   ├── dto/
-    │   │   └── exception/
+    │   │   ├── UserManagementApplication.java  # Entry point
+    │   │   ├── controller/             # REST endpoints
+    │   │   ├── service/                # Business logic
+    │   │   ├── repository/             # Database access (Spring Data JPA)
+    │   │   ├── entity/                 # Database tables as Java classes
+    │   │   ├── dto/                    # Request/response objects & validation
+    │   │   └── exception/              # Custom exceptions & global handler
     │   └── resources/
-    │       ├── application.properties
-    │       └── static/
+    │       ├── application.properties  # App & database configuration
+    │       └── static/                 # FRONTEND
     │           ├── index.html
     │           ├── style.css
     │           └── app.js
     └── test/
         └── java/com/chaitanya/usermanagement/
-            ├── service/
-            └── controller/
+            ├── service/                # Service unit tests
+            └── controller/             # Controller tests
 ```
-
 
 
 ## Setup & Run

@@ -1,14 +1,9 @@
 # User Management System – Spring Boot REST API
 
 A company-style User Management System built with **Spring Boot**. It manages employees and system users with roles, departments, and active/inactive status, and includes a simple web interface.
-
-**Author:** Deshaboina Chaitanya  
-**Email:** chaitanya4157@gmail.com  
-**Location:** Hyderabad, Telangana
-
 ---
 
-## Features
+# Features
 
 - Create, view, update, and delete users
 - Each user has: name, email, phone, department, **role** (Admin / Manager / Employee) and **status** (Active / Inactive)
@@ -19,7 +14,7 @@ A company-style User Management System built with **Spring Boot**. It manages em
 - Web frontend (HTML, CSS, JavaScript) served by the same Spring Boot app
 - Unit tests with JUnit 5 and Mockito (service and controller layers)
 
-## Tech Stack
+# Tech Stack
 
 | Technology | Purpose |
 |---|---|
@@ -33,9 +28,8 @@ A company-style User Management System built with **Spring Boot**. It manages em
 | JUnit 5 + Mockito | Testing |
 | Maven | Build tool |
 
-## Project Structure
+# Project Structure
 
-```
 user-management/
 ├── pom.xml
 ├── mvnw / mvnw.cmd
@@ -60,9 +54,9 @@ user-management/
         └── java/com/chaitanya/usermanagement
             ├── service      → UserServiceImplTest
             └── controller   → UserControllerTest
-```
 
-## Setup & Run
+
+# Setup & Run
 
 **Prerequisites:** JDK 21, MySQL (running)
 
@@ -72,21 +66,21 @@ user-management/
    DB_URL=jdbc:mysql://localhost:3306/user_management_db?createDatabaseIfNotExist=true
    DB_USERNAME=root
    DB_PASSWORD=your_db_password
-   ```
+   
    `.env` is listed in `.gitignore`, so your password is never pushed to GitHub.
 3. **Run the tests**
-   ```bash
+   bash
    ./mvnw test
-   ```
+   
 4. **Start the application**
-   ```bash
+   bash
    ./mvnw spring-boot:run
-   ```
+   
 5. Open **http://localhost:8080** for the web UI. The API is at `http://localhost:8080/api/users`.
 
 (On Windows PowerShell use `.\mvnw.cmd` instead of `./mvnw`.)
 
-## API Endpoints
+# API Endpoints
 
 | Method | URL | Description | Success |
 |---|---|---|---|
